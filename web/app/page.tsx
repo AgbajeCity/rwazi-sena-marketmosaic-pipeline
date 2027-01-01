@@ -289,8 +289,8 @@ export default function DashboardPage() {
                   <span className="text-[#F15A29]">Now we know which ones decide.</span>
                 </h1>
                 <p className="mx-auto mt-5 max-w-2xl text-sm leading-relaxed text-zinc-300 sm:text-base">
-                  Built by the Rwazi Insights team. It scores our Market Mosaic subscribers
-                  and surfaces pre-qualified executives for Sena and Rwazi&rsquo;s enterprise monetisation.
+                  Designed and shipped by Ayomide Agbaje for the Rwazi Insights team. It scores our Market
+                  Mosaic subscribers and surfaces pre-qualified executives for Sena and Rwazi&rsquo;s enterprise monetisation.
                 </p>
               </div>
             </div>
@@ -381,7 +381,7 @@ export default function DashboardPage() {
         <div className="mx-auto flex max-w-7xl items-center justify-between px-6">
           <MarketMosaicLogo className="opacity-70" />
           <p className="text-xs text-zinc-400">
-            Internal tool · Built by the Rwazi Insights team · Data from Market Mosaic
+            Internal tool · Designed and shipped by Ayomide Agbaje for the Rwazi Insights team · Data from Market Mosaic
           </p>
         </div>
       </footer>

@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+.env
+.next/
+
+# Subscriber data stays out of version control
+sena_pipeline/cache/*.json
+sena_pipeline/outputs/*.csv
+sena_pipeline/outputs/*.md
+sena_pipeline/outputs/*.txt
+.env*
+!.env*.example
